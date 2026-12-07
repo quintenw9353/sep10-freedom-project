@@ -59,7 +59,17 @@ technology, this helps them have more features and lets them have the way to do 
 
 
 ## Part B: Possible Future Technology
-* Rapidly advancing machines designed to print materials
-* Such machines can produce the materials people need, making it simpler
- to obtain supplies for construction projects or other creative endeavors.
-* drawing AI that give Advice when drawing or give model or give model to people to draw.
+
+* RAPIDLY ADVANCING MACHINES DESIGNED TO PRINT MATERIAL
+  - color input if the drawing required color.
+Such machines can produce the materials people need, making it simpler to obtain supplies for construction projects or other creative endeavors.
+
+* DRAWING AI THAT GIVE ADVICE WHEN DRAWING OR GIVE MODEL FROM OTHER PEOPLE DRAWING
+  - Not AI generate drawing.
+  - Include different styles of drawing from different times as models.
+
+* DETAIL MODE FOR DRAWING(device)
+  - detail mode means it will not affect the main drawing but adding shadow or lighting to drawing to make it more detailed or real.
+
+* MIRROR MODE(device)
+  - cut the screen in half and drawing one side the other side will have the same drawing as well but as parallel to match the drawing for make face or eye or more difficult drawing easier.
