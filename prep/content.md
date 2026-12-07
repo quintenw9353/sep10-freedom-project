@@ -1,12 +1,7 @@
 # Content
 Topic: **Drawing**
 ## Overview / Introduction / Context
-* Drawing is a familiar pastime many people enjoy during their free time. It
- also serves as a way for individuals to explore their creativity, discover their
- strengths, and see what they might be capable of achieving.
-
-* When used with technology, digital tools, or traditional physical
- materials, drawing generally brings more benefits than drawbacks.
+* Drawing is a familiar pastime many people enjoy during their free time. It also serves as a way for individuals to explore their creativity, discover their strengths, and see what they might be capable of achieving. When used with technology, digital tools, or traditional physical materials, drawing generally brings more benefits than drawbacks as it help people with no physical drawing tool to access to online drawing which making them still can access to drawing.
 ## Part A: existing technology
 ##### Software
 ###### I order it in free to not free
