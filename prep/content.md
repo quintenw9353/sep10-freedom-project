@@ -1,7 +1,7 @@
 # Content
 Topic: **Drawing**
 ## Overview / Introduction / Context
-* Drawing is a familiar pastime many people enjoy during their free time. It also serves as a way for individuals to explore their creativity, discover their strengths, and see what they might be capable of achieving. When used with technology, digital tools, or traditional physical materials, drawing generally brings more benefits than drawbacks as it help people with no physical drawing tool to access to online drawing which making them still can access to drawing.
+* Drawing is a familiar pastime many people enjoy during their free time. It also serves as a way for individuals to explore their creativity, discover their strengths, and see what they might be capable of achieving. When used with technology, digital tools, or traditional physical materials, drawing generally brings more benefits than drawbacks as it help people with no physical drawing tool to access to online drawing which making them still can access to drawing. Also, future technology may also benefitbenefit the drawer and architect as new technology can make drawing and sketch more easier for them. 
 ## Part A: existing technology
 ##### Software
 ###### I order it in free to not free
@@ -59,9 +59,10 @@ technology, this helps them have more features and lets them have the way to do 
   - color input if the drawing required color.
 Such machines can produce the materials people need, making it simpler to obtain supplies for construction projects or other creative endeavors.
 
-* DRAWING AI THAT GIVE ADVICE WHEN DRAWING OR GIVE MODEL FROM OTHER PEOPLE DRAWING
+* AI that gives advice to users when needed or gives advice from other different users.
   - Not AI generate drawing.
   - Include different styles of drawing from different times as models.
+  - Users can post unfinished work to seek help from other users.
 
 * DETAIL MODE FOR DRAWING(device)
   - detail mode means it will not affect the main drawing but adding shadow or lighting to drawing to make it more detailed or real.
